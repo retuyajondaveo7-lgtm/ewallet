@@ -29,8 +29,6 @@ Requires Node.js 24+. No `npm install` needed.
 - `transactions`: ledger (ref, user, type, counterparty, amount, fee, status, note, time, idempotency key)
 - Limits are constants in `wallet.js`: ₱50,000 per transaction, ₱100,000 daily.
 
-## Safety design
-Integer centavos; atomic SQL transactions; idempotency keys against double submits; scrypt hashing; HttpOnly SameSite cookies; output escaping and CSP; triggers block deleting entries or editing final ones.
 
-## Known limits
-No QR image (shareable link instead), no reversal or pending-settlement flow, no real verification, no login rate limit, no automated tests.
+
+
