@@ -1,0 +1,57 @@
+:root{--ink:#10301f;--sea:#14803f;--sun:#f2b63d;--mist:#eef4f3;--paper:#fff;--bad:#a8261b}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 "Trebuchet MS",system-ui,sans-serif;background:var(--mist);color:var(--ink);overflow-wrap:anywhere}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:12px 16px;background:var(--ink)}
+header a{color:#fff;text-decoration:none}nav{display:flex;flex-wrap:wrap;gap:14px}.brand{font-weight:700}
+main{max-width:960px;margin:auto;padding:16px}h1{font-size:1.5rem}
+.money{font-variant-numeric:tabular-nums;white-space:nowrap}
+.balance{background:var(--sea);color:#fff;padding:24px;border-radius:20px 20px 4px 4px;border-bottom:6px solid var(--sun)}.balance strong{display:block;font-size:2.4rem}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}
+button,.button{font:inherit;padding:12px;border:0;border-radius:8px;background:var(--sea);color:#fff;text-align:center;text-decoration:none;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}.quiet{background:#d8e6e4;color:var(--ink)}
+form,.panel{display:grid;gap:12px;max-width:480px}label{display:grid;gap:4px}
+input,select{font:inherit;padding:10px;border:1px solid #5d7480;border-radius:6px;width:100%;min-width:0}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}.error{color:var(--bad);margin:0}
+.ledger{list-style:none;padding:0}.ledger button{display:flex;justify-content:space-between;gap:12px;width:100%;background:var(--paper);color:var(--ink);text-align:left;border-radius:0;border-bottom:1px solid #d8e6e4}
+dialog{border:0;border-radius:12px;padding:20px;width:min(92vw,420px)}dialog::backdrop{background:#132a3acc}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;border-block:2px dashed #8aa;padding:12px 0}dd{margin:0;text-align:right}
+dd.money{white-space:normal}
+@media(min-width:768px){.actions{grid-template-columns:repeat(4,1fr)}}
+.demo{background:#fff6dc;border-left:4px solid var(--sun);padding:8px 12px;max-width:480px}
+input[type=checkbox]{width:auto}
+#guardian:not([hidden]){display:grid;gap:12px}
+
+body{background:linear-gradient(#e0f2e6,#f4f8f5 260px) no-repeat}
+header{align-items:center;background:linear-gradient(90deg,#0d3b22,#14803f)}
+.brand::before{content:"\25C6  ";color:var(--sun)}
+.avatar{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--sun);color:var(--ink)!important;font-weight:700;font-size:.85rem}
+.balance{background:linear-gradient(135deg,#0b4f29,#178a44);box-shadow:0 10px 24px #14803f55;position:relative;overflow:hidden;border-radius:20px;border-bottom:0}
+.balance::after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:#ffffff1f;pointer-events:none}
+.balance .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.eye,.copy{background:#ffffff33;padding:4px 10px;font-size:.85rem}.wid{letter-spacing:.05em}
+.actions .button{display:grid;gap:2px;padding:14px 8px;background:var(--paper);color:var(--ink);box-shadow:0 2px 8px #10301f1a;font-weight:700}
+.actions .button span{font-size:1.5rem;color:var(--sea)}
+.card{background:var(--paper);border-radius:16px;padding:16px;box-shadow:0 2px 8px #10301f14;margin-bottom:16px}
+.bar{background:#e3efe7;border-radius:99px;height:10px;overflow:hidden;margin:4px 0 12px}.bar i{display:block;height:100%}
+.ico{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:50%;font-weight:700}
+.ico.in{background:#d9f3e2;color:#0d6b35}.ico.out{background:#fde3df;color:var(--bad)}
+.ledger button{align-items:center;border-radius:12px;margin-bottom:6px;box-shadow:0 1px 4px #10301f14;border-bottom:0}.grow{flex:1;min-width:0}
+.plus{color:#0d6b35;font-weight:700}.minus{color:var(--bad);font-weight:700}
+.badge{font-size:.72rem;padding:1px 8px;border-radius:99px;background:#e3efe7;color:var(--ink)}.badge.Pending{background:#fff1c9}.badge.Failed{background:#fde3df;color:var(--bad)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.chip{padding:6px 12px;border-radius:99px;background:#d9f3e2;color:var(--ink)}
+.qrcard{display:grid;justify-items:center;gap:4px;background:var(--paper);border-radius:20px;padding:20px;box-shadow:0 4px 16px #10301f1f;max-width:320px;margin-bottom:16px}
+#qr{background:#fff;padding:8px;border:4px solid var(--sea);border-radius:12px}#qr svg{display:block;width:220px;height:220px}
+
+.brand{display:flex;align-items:center;gap:8px;font-size:1.1rem}.brand::before{content:none}
+h1{background:linear-gradient(90deg,#0b4f29,#178a44);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content}
+form>button:not([type="button"]){background:linear-gradient(135deg,#1fa355,#0b6e3a);box-shadow:0 4px 10px #14803f44}
+button.quiet{background:linear-gradient(#e8f5ec,#cfe5d6);color:var(--ink)}
+.actions .button span{display:grid;place-items:center;width:44px;height:44px;margin:0 auto 4px;border-radius:50%;background:linear-gradient(135deg,#3ddc84,#178a44);color:#fff}
+.actions .button:hover{transform:translateY(-2px);box-shadow:0 6px 14px #14803f33}
+.card{background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,#3ddc84,#f2b63d) border-box;border:2px solid transparent}
+.balance{isolation:isolate}.balance::before{content:"";position:absolute;z-index:-1;left:-30px;bottom:-60px;width:150px;height:150px;border-radius:50%;background:#f2b63d44}
+.balance::after{z-index:-1}
+.ico.in{background:linear-gradient(135deg,#d9f3e2,#a8e6c0)}.ico.out{background:linear-gradient(135deg,#fde3df,#f8bdb5)}
+.hero{display:grid;justify-items:center;text-align:center;gap:2px;padding:24px 16px;max-width:480px;margin-bottom:16px;color:#fff;border-radius:20px;background:radial-gradient(circle at 20% 0,#3ddc8466,transparent 55%),linear-gradient(135deg,#0b4f29,#178a44);box-shadow:0 8px 20px #14803f44}
+.hero strong{font-size:1.4rem}
+#qr{background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#3ddc84,#0b4f29) border-box;border:4px solid transparent}
+dialog{background:linear-gradient(#fff,#eef7f1);border-top:6px solid var(--sun)}
